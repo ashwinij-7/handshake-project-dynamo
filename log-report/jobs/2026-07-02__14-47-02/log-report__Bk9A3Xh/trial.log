@@ -1,0 +1,14 @@
+Skipping image OS validation for hb__dynamo-log-report: docker inspect returned 1
+Failed to download artifact '/app/report.json' (best-effort)
+Traceback (most recent call last):
+  File "C:\Users\Ashwini\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\trial\artifact_handler.py", line 199, in _download_artifact
+    await source_env.download_file(
+  File "C:\Users\Ashwini\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 558, in download_file
+    await self._platform.download_file(source_path, target_path)
+  File "C:\Users\Ashwini\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker_unix.py", line 48, in download_file
+    await self._env._run_docker_compose_command(
+  File "C:\Users\Ashwini\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 369, in _run_docker_compose_command
+    raise RuntimeError(
+RuntimeError: Docker compose command failed for environment dynamo/log-report. Command: docker compose --project-name log-report__bk9a3xh --project-directory C:\Users\Ashwini\Downloads\fix-task-broken\log-report\environment -f C:\Users\Ashwini\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker-compose-base.yaml -f C:\Users\Ashwini\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker-compose-build.yaml -f C:\Users\Ashwini\AppData\Local\Temp\tmpz870p_if\docker-compose-mounts.json -f C:\Users\Ashwini\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker-compose-no-network.yaml cp main:/app/report.json jobs\2026-07-02__14-47-02\log-report__Bk9A3Xh\artifacts\report.json. Return code: 1. Stdout:  log-report__bk9a3xh-main-1 Copying log-report__bk9a3xh-main-1:/app/report.json to jobs\2026-07-02__14-47-02\log-report__Bk9A3Xh\artifacts\report.json
+Error response from daemon: Could not find the file /app/report.json in container 2bb998efbdb4ae7b60d58dfedbdaa80a63c3dcf473194e75aab9518bc34c6d98
+. Stderr: None. 

@@ -1,0 +1,14 @@
+Skipping image OS validation for hb__dynamo-log-report: docker inspect returned 1
+Failed to download artifact '/app/report.json' (best-effort)
+Traceback (most recent call last):
+  File "C:\Users\Ashwini\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\trial\artifact_handler.py", line 199, in _download_artifact
+    await source_env.download_file(
+  File "C:\Users\Ashwini\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 558, in download_file
+    await self._platform.download_file(source_path, target_path)
+  File "C:\Users\Ashwini\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker_unix.py", line 48, in download_file
+    await self._env._run_docker_compose_command(
+  File "C:\Users\Ashwini\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 369, in _run_docker_compose_command
+    raise RuntimeError(
+RuntimeError: Docker compose command failed for environment dynamo/log-report. Command: docker compose --project-name log-report__vhqnpiw --project-directory C:\Users\Ashwini\Downloads\fix-task-broken\log-report\environment -f C:\Users\Ashwini\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker-compose-base.yaml -f C:\Users\Ashwini\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker-compose-build.yaml -f C:\Users\Ashwini\AppData\Local\Temp\tmpwt7y9upw\docker-compose-mounts.json -f C:\Users\Ashwini\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker-compose-no-network.yaml cp main:/app/report.json jobs\2026-07-02__15-04-47\log-report__vhQNpiw\artifacts\report.json. Return code: 1. Stdout:  log-report__vhqnpiw-main-1 Copying log-report__vhqnpiw-main-1:/app/report.json to jobs\2026-07-02__15-04-47\log-report__vhQNpiw\artifacts\report.json
+Error response from daemon: Could not find the file /app/report.json in container 5335df3fa5fe04d85e9ef02c83ee01b5abb78af798a0ead3798bb60aaf11df1f
+. Stderr: None. 
